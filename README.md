@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ali Sami
 
-<!--
-**alawi17v/alawi17v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+doin a little engineering
 
-Here are some ideas to get you started:
+<p>
+<a href="https://www.linkedin.com/in/aliasami1/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" alt="LinkedIn"></a>
+<a href="Engineer.pdf"><img src="https://img.shields.io/badge/CV-PDF-2EA44F?style=flat-square&logo=readdotcv&logoColor=white" alt="CV"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Ongoing projects
+
+- 🏎️ [chassis](https://github.com/alawi17v/chassis) is a web app for viewing and editing personal vehicle configurations.
+
+### Things I made
+
+- 🐱 [ascii-cat](https://github.com/alawi17v/ascii-cat) is an ASCII screen saver for macOS.
